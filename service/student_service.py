@@ -83,27 +83,3 @@ class StudentService:
         self.subject_repository.update_subject_score(course_score)
 
 
-
-
-
-    # def add_student(self, student: Student):
-    #     student_list.append(student)
-
-    # def delete_student(self, id: int):
-    #     for student in student_list:
-    #         if id == student.id:
-    #             student_list.remove(student)
-
-    # def update_student(self, id: int, update_payload: UpdateStudent):
-    #     for student in student_list:
-    #         if id == student.id:
-    #             if update_payload.name:
-    #                 student.name = update_payload.name
-    #             if update_payload.age:
-    #                 student.age = update_payload.age
-    #             if update_payload.email:
-    #                 student.email = update_payload.email
-
-    #             student_list.remove = student
-    #             student_list.append = student
-
